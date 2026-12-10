@@ -9,7 +9,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else (os.path.dirname(_HERE) if os.path.b
 PUBLISHER = sys.argv[2] if len(sys.argv) > 2 else "snappa-alex"
 # Public GitHub repository, e.g. "https://github.com/your-name/snappa-pastel".
 # Once set, the Marketplace listing links to it and README images can use relative paths.
-REPOSITORY = ""
+REPOSITORY = "https://github.com/alexander-chekal3/snappa-pastel"
 
 # ---- Palette straight from AizenDark.itermcolors -------------------------
 bg       = "#1a1a1a"   # Background / Ansi 0
@@ -858,7 +858,7 @@ Pastel color themes for VS Code, named after cat coats: five dark and two light.
 
 Every theme uses a plain neutral background instead of the usual blue or purple tint, so the pastels do the work. The colors are soft enough for long sessions but still distinct, so keywords, strings, functions and types are easy to tell apart at a glance. Each theme also colors the integrated terminal to match.
 
-<!-- screenshots -->
+![Snappa Pastel Tuxedo](images/screenshots/tuxedo.png)
 
 ## Dark themes
 
@@ -874,6 +874,26 @@ Every theme uses a plain neutral background instead of the usual blue or purple 
 * **Siamese:** the light version of Tabby.
 
 On a light background, pastels are too faint to read as text, so the light themes use deeper versions of the same hues. Every code color has at least 4.6:1 contrast against the background.
+
+## Screenshots
+
+### Tabby
+![Snappa Pastel Tabby](images/screenshots/tabby.png)
+
+### Calico
+![Snappa Pastel Calico](images/screenshots/calico.png)
+
+### Smoke
+![Snappa Pastel Smoke](images/screenshots/smoke.png)
+
+### Bombay
+![Snappa Pastel Bombay](images/screenshots/bombay.png)
+
+### Cream
+![Snappa Pastel Cream](images/screenshots/cream.png)
+
+### Siamese
+![Snappa Pastel Siamese](images/screenshots/siamese.png)
 
 ## Install
 
