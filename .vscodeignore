@@ -1,0 +1,11 @@
+.github/**
+.gitignore
+docs/**
+samples/**
+scripts/**
+test/**
+node_modules/**
+package-lock.json
+images/screenshots/**
+images/icon.svg
+*.vsix

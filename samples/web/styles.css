@@ -1,0 +1,70 @@
+/* Trailhead Coffee styles */
+:root {
+  --bg: #1a1a1a;
+  --text: #d0d6f0;
+  --accent: #c8a2f4;
+  --radius: 12px;
+  --gap: 1.5rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.logo span {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+#menu h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.02em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--gap);
+}
+
+.card {
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.04);
+  transition: transform 150ms ease-out;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.btn.added::after {
+  content: " ✓";
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

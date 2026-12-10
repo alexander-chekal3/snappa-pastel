@@ -1,0 +1,23 @@
+{
+  "name": "trailhead-api",
+  "version": "2.4.1",
+  "private": true,
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "cors": ["https://example.com", "http://localhost:3000"],
+    "timeoutMs": 15000
+  },
+  "database": {
+    "url": "postgres://localhost:5432/trailhead",
+    "pool": { "min": 2, "max": 10 },
+    "ssl": false
+  },
+  "features": {
+    "darkMode": true,
+    "betaCheckout": false,
+    "maxCartItems": 25
+  },
+  "logLevel": "info",
+  "maintainer": null
+}

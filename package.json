@@ -1,0 +1,117 @@
+{
+  "name": "snappa-pastel",
+  "displayName": "Snappa Pastel",
+  "description": "Pastel color themes for VS Code: five dark and two light, named after cat coats, with matching terminal colors.",
+  "version": "1.1.0",
+  "publisher": "snappa-alex",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1a1a1a",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "light theme",
+    "pastel",
+    "color theme",
+    "terminal",
+    "minimal",
+    "oled",
+    "cat"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Snappa Pastel Tuxedo",
+        "uiTheme": "vs-dark",
+        "path": "./themes/snappa-pastel-tuxedo-color-theme.json"
+      },
+      {
+        "label": "Snappa Pastel Tabby",
+        "uiTheme": "vs-dark",
+        "path": "./themes/snappa-pastel-tabby-color-theme.json"
+      },
+      {
+        "label": "Snappa Pastel Calico",
+        "uiTheme": "vs-dark",
+        "path": "./themes/snappa-pastel-calico-color-theme.json"
+      },
+      {
+        "label": "Snappa Pastel Smoke",
+        "uiTheme": "vs-dark",
+        "path": "./themes/snappa-pastel-smoke-color-theme.json"
+      },
+      {
+        "label": "Snappa Pastel Bombay",
+        "uiTheme": "vs-dark",
+        "path": "./themes/snappa-pastel-bombay-color-theme.json"
+      },
+      {
+        "label": "Snappa Pastel Cream",
+        "uiTheme": "vs",
+        "path": "./themes/snappa-pastel-cream-color-theme.json"
+      },
+      {
+        "label": "Snappa Pastel Siamese",
+        "uiTheme": "vs",
+        "path": "./themes/snappa-pastel-siamese-color-theme.json"
+      }
+    ],
+    "configuration": {
+      "title": "Snappa Pastel",
+      "properties": {
+        "snappaPastel.accentColor": {
+          "type": "string",
+          "default": "purple",
+          "enum": [
+            "purple",
+            "blue",
+            "teal",
+            "green",
+            "yellow",
+            "orange",
+            "pink"
+          ],
+          "enumDescriptions": [
+            "#c4b5ff in dark themes, #7a5fc3 in light themes",
+            "#94c0ff in dark themes, #3473ca in light themes",
+            "#90dcd0 in dark themes, #07877a in light themes",
+            "#a4e09c in dark themes, #37892e in light themes",
+            "#e9d299 in dark themes, #b38d15 in light themes",
+            "#f8b080 in dark themes, #b05904 in light themes",
+            "#ff9eab in dark themes, #bb475e in light themes"
+          ],
+          "markdownDescription": "Accent color for notification badges, the active tab, panel and sidebar markers, buttons, focus outlines and the progress bar. Applies to every Snappa Pastel theme."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "snappaPastel.chooseAccent",
+        "title": "Choose Accent Color",
+        "category": "Snappa Pastel"
+      }
+    ]
+  },
+  "scripts": {
+    "generate": "python3 scripts/generate.py",
+    "test": "node test/accent.test.js extension.js",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "ovsx": "^1.5.0"
+  }
+}
